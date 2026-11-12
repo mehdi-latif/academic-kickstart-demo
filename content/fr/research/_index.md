@@ -21,6 +21,8 @@ tags:
 
 ## Positionnement scientifique
 
+{{< figure src="/img/triquetra_FR.svg" width="450" alt="Mathématiques, Physique et Informatique" >}}
+
 Mes recherches se situent à l’intersection des problèmes inverses, de la reconstruction statistique, de l’optimisation et du calcul scientifique.
 
 Je m’intéresse aux méthodes statistiques et numériques pour les problèmes inverses mal posés, au-delà d’une modalité d’imagerie ou d’un contexte applicatif particulier. Ces questions mobilisent des outils à l’interface entre modélisation, statistiques, optimisation, analyse numérique et calcul scientifique, notamment lorsque l’information doit être reconstruite à partir de données indirectes, bruitées ou incomplètes.

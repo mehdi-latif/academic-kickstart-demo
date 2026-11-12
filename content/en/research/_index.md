@@ -23,6 +23,8 @@ tags:
 
 ## Scientific positioning
 
+{{< figure src="/img/triquetra_EN.svg" width="450" alt="Mathematics, Physics and Computer Science" >}}
+
 My research lies at the intersection of inverse problems, statistical reconstruction, optimization and scientific computing.
 
 I am interested in statistical and numerical methods for ill-posed inverse problems, beyond a specific imaging modality or application context. These questions involve tools at the interface between modelling, statistics, optimization, numerical analysis and scientific computing, especially when information has to be reconstructed from indirect, noisy or incomplete data.
