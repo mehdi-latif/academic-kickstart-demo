@@ -2,9 +2,9 @@
 title: "Imagerie 3γ multi-classe : correction du positron range, information de Fisher et sélection des classes d'événements"
 authors:
 - admin
-- J. Idier
-- T. Carlier
-- S. Stute
+- Jérôme IDIER
+- Thomas CARLIER
+- Simon STUTE
 
 research_areas:
 - Imagerie tomographique
