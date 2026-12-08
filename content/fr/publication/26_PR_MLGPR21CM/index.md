@@ -26,7 +26,7 @@ slug: "projet-recherche-mlgpr21cm"
 
 # 7 = Thesis; 8 = Patent
 
-publication_types: [0]
+publication_types: [4]
 
 publication: "Projet de recherche indépendant"
 publication_short: "Projet de recherche indépendant"
