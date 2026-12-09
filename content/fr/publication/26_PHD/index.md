@@ -53,7 +53,7 @@ url_dataset: ""
 url_poster: ""
 url_project: ""
 url_slides: ""
-url_source: ""
+url_source: "https://theses.hal.science/tel-05899745v1"
 url_video: ""
 
 image:
