@@ -46,7 +46,7 @@ abstract: We focus on the exact resolution of sparse spectral unmixing problems,
 summary: We focus on the exact resolution of sparse spectral unmixing problems, that is, the search for cardinality-limited linear least squares solutions under non-negativity and sum-to-one constraints. 
 
 # tags: Informatique [cs]/Traitement du signal et de l'image [eess.SP]Informatique [cs]/Recherche opérationnelle [math.OC] Mathématiques [math]/Combinatoire [math.CO]
-tags: ['Branch-and-bound','Python','Unmixing','HHyperspectral imaging','Optimization','Sparsity','Open source solver']
+tags: ['Branch-and-bound','Python','Unmixing','Hyperspectral imaging','Optimization','Sparsity','Open source solver']
 
 # Display this page in the Featured widget?
 featured: true

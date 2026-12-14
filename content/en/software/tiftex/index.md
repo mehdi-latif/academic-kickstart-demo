@@ -1,33 +1,27 @@
 ---
-title: TIFTEX
-summary: A basic bash script with a few options for compiling TeX from a terminal, without using an IDE. You can even compile a bibliography without repeating the same commands three times 😄.
-
+title: "TIFTEX"
+summary: "A small Bash script for compiling LaTeX documents from a terminal, including the bibliography in one step, without an IDE."
 tags:
   - Tools
   - LaTeX
-research_areas:
-
+research_areas: []
 software_stack:
   - Bash
   - LaTeX
-
 date: '2021-01-01T00:00:00Z'
-
-# Optional external URL for project (replaces project detail page).
-external_link: 'https://gitlab.com/mlatif/tif-tex'
-
+# The list title links to this page; the Code button links to the repository.
+external_link: ''
+url_code: 'https://gitlab.com/mlatif/tif-tex'
 image:
-  caption:
+  caption: ''
   focal_point: Smart
-
-url_code: ''
-url_slides: ''
-url_video: ''
-
-# Slides (optional).
-#   Associate this project with Markdown slides.
-#   Simply enter your slide deck's filename without extension.
-#   E.g. `slides = "example-slides"` references `content/slides/example-slides.md`.
-#   Otherwise, set `slides = ""`.
-slides: ""
 ---
+
+**TIFTEX** wraps the usual LaTeX compilation steps in a single command-line tool:
+
+* compile a document, including the BibTeX pass, without repeating the commands by hand;
+* clean auxiliary files;
+* open the resulting PDF;
+* archive the main file and its contents as a zip.
+
+A personal productivity tool, documented in French in the repository.

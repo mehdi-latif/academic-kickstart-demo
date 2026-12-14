@@ -1,6 +1,6 @@
 ---
 title: Conseils pour l'écriture d'un rapport de TP
-summary: A l'attention des étudiants que j'encadre en TP.
+summary: Advice for the students I supervise in lab sessions on writing a lab report (in French).
 tags:
   - Matlab
   - LaTeX

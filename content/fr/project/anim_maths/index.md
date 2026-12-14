@@ -33,17 +33,10 @@ slides: ""
 
 ## Exemples proposés: 
 
-1. [Optimisation par recherche linéaire](#optim_rl); 
-2. [Optimisation linéaire sous contraintes](#optim_lin);
-3. [Simulations de lois de probabilité et convergence des variables aléatoires](#simu_proba);
-4. [Inférence statistiques](#stat_inf). 
+1. [Optimisation linéaire sous contraintes](#optim_lin);
+2. [Simulations de lois de probabilité et convergence des variables aléatoires](#simu_proba);
+3. [Inférence statistique](#stat_inf). 
 
----
-# Optimisation par recherche linéaire:  <a name="optim_rl"></a> 
-Faire une ref vers le Nocedal 
-
-## Optimisation libre:  <a name="optim_rl_wocstr"></a> 
-## Optimisation sous contraintes: <a name="optim_rl_wicstr"></a> 
 ---
 # Optimisation linéaire sous contraintes: <a name="optim_lin"></a> 
 Une série d'exemples issus de la [Recherche Opérationnelle](https://fr.wikipedia.org/wiki/Recherche_op%C3%A9rationnelle) et plus particulièrement de l'[optimisation combinatoire](https://fr.wikipedia.org/wiki/Optimisation_combinatoire).   
@@ -75,8 +68,8 @@ La solution optimale $\boldsymbol{x}^{*}$ au problème $(\mathcal{P})$ est donn�
 
 ## Problèmes de minimisation 
 ### Approche Polyèdrale
-*TODO: mettre un lien vers l'algorithme du simplexe* 
-### Approche par méthodes des flots dans un graphe. 
+Voir l'[algorithme du simplexe](https://fr.wikipedia.org/wiki/Algorithme_du_simplexe).
+
 ---
 # Simulations de lois de probabilité et convergence des variables aléatoires: <a name="simu_proba"></a> 
 Comme indiqué dans le titre, cette section s'intéresse à la simulation de lois de probabilité. Mais on part déjà avec un problème, l'ordinateur est [déterministe](https://fr.wikipedia.org/wiki/Algorithme_d%C3%A9terministe).   

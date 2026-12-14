@@ -76,8 +76,8 @@ slides: ""
 
 Cette note de travail porte sur la reconstruction à trois photons dans la caméra XEMIS2, à partir de plusieurs classes d'événements détectés.
 La version courante de cette note de travail contient :
-- Une modélisation du positron range la mise en oeuvre dans les opérateurs de projection ;
-- La prise en compte du positron range dans la reconstruction multi-classe;
+- Une modélisation du positron range et sa mise en œuvre dans les opérateurs de projection ;
+- La prise en compte du positron range dans la reconstruction multi-classe ;
 - La dérivation mathématique de la matrice d'information de Fisher multi-classe et son implémentation dans CASToR ;
 - Une étude de l'impact du seuil de troncature du screening Compton.
 

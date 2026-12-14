@@ -1,54 +1,38 @@
 ---
-
 title: "NEMA Script"
-summary: "Scripts Bash pour générer des fantômes numériques NEMA NU 4 (sections 3 et 6) et leurs masques associés, avec des sorties compatibles avec des workflows CASToR et POLLUX."
-
-authors:
-- admin
-
-date: "2025-12-30T00:00:00Z"
-publishDate: "2026-07-25T00:00:00Z"
-
+summary: "Un script Bash qui génère les fantômes numériques NEMA NU 4-2008 (qualité d'image, section 6 ; résolution spatiale, section 3) avec un masque binaire par région, prêts pour les chaînes CASToR et POLLUX."
 tags:
-- Tools
-- Bash
-
-software_stack:
-- Bash
-- CASToR
-- POLLUX
-
+  - Tools
 research_areas:
-- Imagerie tomographique
-- Reconstruction statistique
-
-
-featured: false
-
-# Optional external URL for project (replaces project detail page).
-external_link: 'https://gitlab.com/mlatif/nema_script'
-
-url_code: ""
-url_pdf: ""
-url_slides: ""
-url_video: ""
-url_dataset: ""
-
+  - Tomographic imaging
+  - Statistical reconstruction
+software_stack:
+  - Bash
+  - CASToR
+  - POLLUX
+date: '2025-12-30T00:00:00Z'
+# The list title links to this page; the Code button links to the repository.
+external_link: ''
+url_code: 'https://gitlab.com/mlatif/nema_script'
 image:
-caption: ""
-focal_point: ""
-preview_only: false
-
-## projects: []
-
+  caption: ''
+  focal_point: Smart
 ---
 
-**NEMA Script** regroupe des scripts destinés à générer et préparer des fantômes numériques de type NEMA pour des expériences de reconstruction tomographique.
+**NEMA Script** génère les versions numériques des deux fantômes TEP petit animal définis par la norme **NEMA NU 4-2008**, pour des expériences de reconstruction :
 
-Deux fantômes sont actuellement disponibles : 
-- le fantôme NEMA NU 4  de la section 3 pour l'analyse de la résolution spatiale 
-- le fantôme NEMA NU 4 pour l'évaluation de la qualité image (section 6). 
+* le **fantôme de qualité d'image** (section 6 de la norme) ;
+* le **fantôme de résolution spatiale** (section 3).
 
-Les sorties sont compatibles avec les workflows de reconstruction CASToR et POLLUX.
+### Fonctionnalités
 
+* Taille de voxel isotrope au choix ; les dimensions de l'image sont calculées automatiquement.
+* Padding symétrique et surpixellisation indépendante selon chaque axe, pour des bords de volume partiel plus réguliers.
+* Valeurs d'activité distinctes pour les régions chaudes et froides.
+* Un **masque binaire par élément géométrique** (même matrice, taille de voxel et centrage que le fantôme), pour l'analyse par régions d'intérêt.
+* Export au format d'entrée du simulateur [POLLUX](/fr/software/pollux/). Les images sont au format Interfile (`.hdr`/`.img` en flottants 32 bits), lisible par CASToR et ImageJ.
+* Nommage systématique des sorties selon le type de fantôme, la taille de voxel, le padding et la surpixellisation.
 
+### Prérequis
+
+Le script s'appuie sur l'exécutable `create_phantom`, initialement développé par S. Stute et modifié pour le projet POLLUX (inclus dans le dépôt POLLUX, compilé avec `make`). Le README documente toutes les options et donne des exemples commentés.

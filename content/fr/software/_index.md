@@ -88,5 +88,5 @@ summary = "Codes de recherche, simulation Monte-Carlo, outils scientifiques et s
  css_class = ""
 +++
 
-Cette page regroupe les logiciels et outils scientifiques développés dans le cadre de mes travaux de recherche.
+Codes de recherche développés pendant et avant ma thèse : un solveur exact d'optimisation parcimonieuse ([MIMOSA UNMIX](/fr/software/mimosa_eusipco/), installable depuis conda-forge), une extension de reconstruction pour CASToR, des simulateurs Monte Carlo pour l'imagerie à trois photons et des outils associés. Cliquer sur un titre pour le détail, ou sur **Code** pour le dépôt.
 

@@ -61,6 +61,9 @@ featured: true
 #   url: http://example.org
 
 url_pdf: 'https://hal.science/hal-04197715'
+links:
+- name: arXiv
+  url: https://arxiv.org/abs/2309.05324
 # url_code: 'https://github.com/wowchemy/wowchemy-hugo-themes'
 # url_dataset: 'https://github.com/wowchemy/wowchemy-hugo-themes'
 url_poster: 'https://hal.science/hal-04191865'

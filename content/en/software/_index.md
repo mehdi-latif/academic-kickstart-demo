@@ -87,5 +87,5 @@ summary = "Research codes, Monte Carlo simulation, scientific tools and utility 
  css_class = ""
 +++
 
-This page gathers selected research codes, simulation tools and scientific utility scripts developed during my research activities.
+Research codes developed during my PhD and before it: an exact sparse-optimization solver ([MIMOSA UNMIX](/en/software/mimosa_eusipco/), installable from conda-forge), a reconstruction extension of CASToR, Monte Carlo simulators for three-photon imaging, and supporting tools. Click a title for details, or **Code** for the repository.
 

@@ -1,6 +1,6 @@
 ---
-title: NIST PARSER
-summary: A Bash script for extracting and formatting the photon cross sections from the [NIST](https://physics.nist.gov/PhysRefData/Xcom/html/xcom1.html) database, which are used in Monte Carlo simulation softwares for $3\gamma$ PET imaging.  
+title: "NIST PARSER"
+summary: "A Bash script that queries the NIST XCOM database and writes photon cross sections for a chosen element and energy range to a text table, as used by the 3γ Monte Carlo simulators."
 tags:
   - Tools
 research_areas:
@@ -11,22 +11,16 @@ research_areas:
 software_stack:
   - Bash
 date: '2022-09-01T00:00:00Z'
-
-# Optional external URL for project (replaces project detail page).
-external_link: 'https://gitlab.com/mlatif/nist_parser'
-
+# The list title links to this page; the Code button links to the repository.
+external_link: ''
+url_code: 'https://gitlab.com/mlatif/nist_parser'
 image:
-  caption:
+  caption: ''
   focal_point: Smart
-
-url_code: ''
-url_slides: ''
-url_video: ''
-
-# Slides (optional).
-#   Associate this project with Markdown slides.
-#   Simply enter your slide deck's filename without extension.
-#   E.g. `slides = "example-slides"` references `content/slides/example-slides.md`.
-#   Otherwise, set `slides = ""`.
-slides: ""
 ---
+
+**NIST PARSER** automates the retrieval of photon interaction cross sections from the [NIST XCOM](https://physics.nist.gov/PhysRefData/Xcom/html/xcom1.html) database, which is otherwise queried by hand through a web form.
+
+* **Input:** atomic number (1–100), and optionally an energy range and step in keV, and output in barn instead of cm²/g.
+* **Output:** a text table with one line per energy: coherent (Rayleigh) and incoherent (Compton) scattering, photoelectric absorption, pair production in the nuclear and electron fields, and total attenuation with and without coherent scattering.
+* Used to produce the xenon (Z = 54) cross sections for [POLLUX](/en/software/pollux/) and [ORION](/en/software/orionconverter/).

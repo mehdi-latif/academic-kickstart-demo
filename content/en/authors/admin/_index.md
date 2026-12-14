@@ -8,7 +8,7 @@ authors:
 # Is this the primary user of the site?
 superuser: true
 # Role/position
-role: "PhD in Signal Processing - Inverse Problems, Statistical Reconstruction and Optimization"
+role: "PhD in Signal Processing · Statistical reconstruction, inverse problems and optimization"
 job: "PhD in Signal Processing"
 
 # Organizations/Affiliations
@@ -41,7 +41,6 @@ education:
       institution: "Nantes Université"
       year: 2018
 
-job:
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
@@ -86,7 +85,22 @@ user_groups:
 - Researchers
 
 ---
-I hold a PhD in Signal Processing. My research focuses on reconstruction, optimization and probabilistic modeling methods for inverse problems in computational imaging.
 
-* **Before my PhD:** research engineer at [LS2N](https://www.ls2n.fr/equipe/sims/) with [Sébastien Bourguignon](https://pagespersowp.ls2n.fr/sebastienbourguignon/), working on sparse optimisation and spectral unmixing.
-* **PhD:** work conducted at [LS2N](https://www.ls2n.fr/equipe/sims/) and [CRCI$^{\text{2}}$NA](https://crci2na.univ-nantes.fr/en/research/team-2/) under the supervision of [Jérôme Idier](https://pagespersowp.ls2n.fr/jeromeidier/en/jerome-idier-3/), [Simon Stute](https://scholar.google.com/citations?user=-OXk9BcAAAAJ&hl) and [Thomas Carlier](https://scholar.google.fr/citations?user=XbbDY1cAAAAJ&hl), on statistical tomographic reconstruction in three-photon medical imaging for hybrid PET/Compton detectors.
+I develop **statistical and combinatorial methods for ill-posed inverse problems** in which the data are heterogeneous, incomplete or low-count, and I turn them into working research code. I have applied them to **hybrid PET/Compton tomography** (PhD) and to **sparse spectral unmixing**.
+
+**I am looking for a postdoctoral position** in inverse problems, computational imaging, statistical reconstruction or optimization, in France or abroad. See my [CV](/files/cv_mlatif_en.pdf) or [get in touch](/en/contact/).
+
+{{< figure src="/img/principle_3gamma.png" width="300" caption="Three-photon (3γ) imaging: the PET line of response (blue) and the Compton cone of the third photon (red) intersect near the emission point. Figure from my PhD thesis." >}}
+
+#### Main contributions
+
+* **Multi-class list-mode reconstruction.** A list-mode maximum-likelihood EM framework that reconstructs a *single* activity image from *all* classes of detected events (PET coincidences, single Compton events, complete and partial three-photon events). Earlier methods for such systems used only fully detected events or combined classes suboptimally. Implemented in the [CASToR](https://castor-project.org/) reconstruction platform. ([Fully3D 2023](/en/publication/23_F3D/), [PhD thesis](/en/publication/26_PHD/))
+* **Information analysis.** Closed-form multi-class Fisher information matrix with Monte Carlo estimators. It shows how much each event class contributes to the image and gives Cramér–Rao bounds.
+* **Fast Compton projector.** An analytical approximation of the Compton projection operator based on voxel deformation, plus an analytical screening algorithm that discards non-contributing voxels. The screening alone accelerated projector evaluation by 2.1× to 3.8× in preliminary tests.
+* **Exact sparse optimization.** A branch-and-bound algorithm that solves ℓ0-constrained spectral unmixing *exactly* under nonnegativity and sum-to-one constraints, released as an open-source C++ solver [packaged on conda-forge](https://anaconda.org/conda-forge/mimosa). ([EUSIPCO 2025](/en/publication/25_EUSIPCO/))
+* **Simulation and tooling.** Monte Carlo simulators for three-photon imaging ([POLLUX](/en/software/pollux/), [ORION](/en/software/orionconverter/)) and NEMA NU 4 phantom generation. See [Software](/en/software/).
+
+#### Background
+
+* **PhD (2021–2026):** [LS2N](https://www.ls2n.fr/equipe/sims/) and [CRCI$^{\text{2}}$NA](https://crci2na.univ-nantes.fr/en/research/team-2/), École Centrale de Nantes, supervised by [Jérôme Idier](https://pagespersowp.ls2n.fr/jeromeidier/en/jerome-idier-3/), [Simon Stute](https://scholar.google.com/citations?user=-OXk9BcAAAAJ&hl) and [Thomas Carlier](https://scholar.google.fr/citations?user=XbbDY1cAAAAJ&hl). Thesis on tomographic reconstruction for the XEMIS2 liquid-xenon PET/Compton camera, defended on 4 March 2026.
+* **Before the PhD:** research engineer at [LS2N](https://www.ls2n.fr/equipe/sims/) with [Sébastien Bourguignon](https://pagespersowp.ls2n.fr/sebastienbourguignon/) (ANR MIMOSA project) on exact sparse optimization. Earlier training in operations research (MSc, Nantes Université / Université libre de Bruxelles).
