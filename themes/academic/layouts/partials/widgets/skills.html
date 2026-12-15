@@ -1,0 +1,45 @@
+{{ $ := .root }}
+{{ $page := .page }}
+{{ $autolink := default true $page.Params.autolink }}
+
+<div class="row">
+  <!--
+  {{ with $page.Params.title }}
+    <div class="col-md-12 section-heading">
+      <h1>{{ . | markdownify | emojify }}</h1>
+      {{ if $page.Params.subtitle }}<p>{{ $page.Params.subtitle | markdownify | emojify }}</p>{{ end }}
+    </div>
+  {{end}}
+  -->
+  {{ with $page.Params.subtitle }}
+    <div class="col-md-12 section-heading">
+      <h1>{{ . | markdownify | emojify }}</h1>
+      <!--{{ if $page.Params.subtitle }}<p>{{ $page.Params.subtitle | markdownify | emojify }}</p>{{ end }}-->
+    </div>
+  {{end}}
+
+  <!-- -->
+  {{ with $page.Content }}
+  <div class="col-md-12">
+    {{ . }}
+  </div>
+  {{ end }}
+  <!-- -->
+  <ul class="fa-ul list-unstyled">
+      {{ range $page.Params.skill }}
+          {{ $pack := or .icon_pack "fas" }}
+          {{ $pack_prefix := $pack }}
+          {{ if in (slice "fab" "fas" "far" "fal") $pack }}
+              {{ $pack_prefix = "fa" }}
+          {{ end }}
+          <li class="list-item" >
+              <i class="fa-li {{ $pack }} {{ $pack_prefix }}-{{ .icon }} fa-1x" aria-hidden="true" style="color:#4caf50" ></i>
+              <div class="col-12">
+                  <h3>{{ .name | markdownify | emojify }}</h3>
+                  {{ with .description }}
+                      <p>{{ . | markdownify | emojify }}</p>
+                  {{ end }}
+              </div>
+          </li>
+      {{end}}
+  </ul>

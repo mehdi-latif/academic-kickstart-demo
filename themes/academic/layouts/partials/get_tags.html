@@ -1,0 +1,8 @@
+{{/* https://mertbakir.gitlab.io/hugo/tag-cloud-in-hugo/ */}}
+{{ with .Param "tags" }}
+    {{ range $index, $tag := (. | sort) }}
+    {{ with $.Site.GetPage (printf "/%s/%s" "tags" $tag) }}
+        <a href="{{ .Permalink }}">#{{ $tag | urlize }}</a>
+    {{ end }}
+    {{ end }}
+{{ end }}
