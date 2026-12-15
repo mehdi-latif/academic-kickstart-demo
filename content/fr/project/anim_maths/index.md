@@ -29,21 +29,14 @@ slides: ""
 ## Remarques générales:
 - Les exemples et animations présents sur cette page sont publiés avec l'autorisation de Madame [Françoise Foucher](https://www.ec-nantes.fr/version-francaise/annuaire/francoise-foucher), responsable du cours de *Mathématiques pour l'ingénieur* à l'ECN;
 - Sur cette page, il n'y aura pas de théorie, juste des jolies figures associées à des exercices de travaux pratiques.
-- **Mes remerciements vont à [Barbara Pascal](https://bpascal-fr.github.io/)** pour m'avoir donné le code qui m'a permis de générer ces animations ;)
 
 ## Exemples proposés: 
 
-1. [Optimisation par recherche linéaire](#optim_rl); 
-2. [Optimisation linéaire sous contraintes](#optim_lin);
+1. [Optimisation linéaire sous contraintes](#optim_lin);
+2. [Optimisation par recherche linéaire](#optim_rl); 
 3. [Simulations de lois de probabilité et convergence des variables aléatoires](#simu_proba);
 4. [Inférence statistiques](#stat_inf). 
 
----
-# Optimisation par recherche linéaire:  <a name="optim_rl"></a> 
-Faire une ref vers le Nocedal 
-
-## Optimisation libre:  <a name="optim_rl_wocstr"></a> 
-## Optimisation sous contraintes: <a name="optim_rl_wicstr"></a> 
 ---
 # Optimisation linéaire sous contraintes: <a name="optim_lin"></a> 
 Une série d'exemples issus de la [Recherche Opérationnelle](https://fr.wikipedia.org/wiki/Recherche_op%C3%A9rationnelle) et plus particulièrement de l'[optimisation combinatoire](https://fr.wikipedia.org/wiki/Optimisation_combinatoire).   
@@ -75,8 +68,17 @@ La solution optimale $\boldsymbol{x}^{*}$ au problème $(\mathcal{P})$ est donn�
 
 ## Problèmes de minimisation 
 ### Approche Polyèdrale
-*TODO: mettre un lien vers l'algorithme du simplexe* 
-### Approche par méthodes des flots dans un graphe. 
+<!-- Faire un simplexe -->
+[WIP](/fr/project/default_soon/)
+
+
+---
+# Optimisation par recherche linéaire:  <a name="optim_rl"></a> 
+<!-- Faire une ref vers le Nocedal  -->
+[WIP](/fr/project/default_soon/)
+## Optimisation libre:  <a name="optim_rl_wocstr"></a> 
+## Optimisation sous contraintes: <a name="optim_rl_wicstr"></a> 
+
 ---
 # Simulations de lois de probabilité et convergence des variables aléatoires: <a name="simu_proba"></a> 
 Comme indiqué dans le titre, cette section s'intéresse à la simulation de lois de probabilité. Mais on part déjà avec un problème, l'ordinateur est [déterministe](https://fr.wikipedia.org/wiki/Algorithme_d%C3%A9terministe).   
@@ -139,8 +141,8 @@ Si on voit que les valeurs de l'espérance et de la variance empiriques sont un 
 - appliquer des méthodes de [réduction de variance](https://fr.wikipedia.org/wiki/R%C3%A9duction_de_la_variance), mais c'est pas au programme.
 
 ## Le Théorème Central Limite  
-*Bon en gros, tout est normal*
-
+<!-- *Bon en gros, tout est normal* -->
+[WIP](/fr/project/default_soon/)
 
 ## Loi forte des grands nombres 
 
